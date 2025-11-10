@@ -1,0 +1,50 @@
+:root{
+
+    --cor-primaria:#30A0B0;
+    --cor-primaria-hover:#1F6974;
+    --cor-secundaria:#F07830;
+    --cor-acento:#A85A21;
+
+    --cor-fundo:#FFFFFF;
+    --cor-texto:#333333;
+    --cor-texto-claro:#666666;
+    --cor-borda:#CCCCCC;
+
+    --cor-sucesso:#28A745;
+    --cor-alerta:#FFC107;
+
+    --fonte-base:16px;
+
+    --tamanho-xl:3rem;
+    --tamanho-lg:2rem;
+    --tamanho-md:1.5rem;
+    --tamanho-sm:1rem;
+    --tamanho-xs:0.875rem;
+
+
+    --espacamento-xxl: 4rem;
+    --espacamento-xl: 3rem;
+    --espacamento-lg: 2rem;
+    --espacamento-md: 1.5rem;
+    --espacamento-sm: 1rem;
+    --espacamento-xs: 0.5rem;
+}
+
+
+*,*::before, *::after {
+    box-sizing: border-box;
+}
+
+body{ 
+    font-family: sans-serif;
+    line-height: 1.5;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    line-height: 1.2;
+}
+
+h1 { font-size: var(--tamanho-lg);}
+h2 { font-size: var(--tamanho-md);}
