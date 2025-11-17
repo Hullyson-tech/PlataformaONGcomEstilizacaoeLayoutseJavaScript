@@ -1,0 +1,159 @@
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+
+    padding-left:var(--espacamento-md) ;
+    padding-right: var(--espacamento-md);
+
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+
+    gap:var(--espacamento-sm);
+}
+
+header .container {
+    display: flex; 
+    align-items: center;
+    justify-content: space-between;
+    
+    grid-template-columns: unset; 
+    gap: 0;
+    
+    padding-top: var(--espacamento-sm);
+    padding-bottom: var(--espacamento-sm);
+}
+
+header .col-6,
+header .col-md-3,
+header .col-md-9 {
+    grid-column: unset !important;
+    width: auto; 
+    flex-grow: 1; 
+    flex-shrink: 0;
+}
+
+header .header-logo img {
+    max-height: 200px;
+    width: auto;
+    display: block; 
+}
+
+header .header-logo {
+    flex-grow: 0; 
+    flex-shrink: 0;
+    margin-right: var(--espacamento-md);
+}
+
+
+
+.col-6 {
+    grid-column: span 6;
+}
+
+.col-4 {
+    grid-column: span 4;
+}
+
+.col-12 {
+    grid-column: span 12;
+}
+
+.cards-grid {
+    display: grid;
+    gap: var(--espacamento-lg);
+}
+    
+
+
+@media screen and (min-width: 768px) {
+    
+    .menu-principal ul {
+        display: flex;
+    }
+    .menu-hamburguer {
+        display: none;
+    }
+    
+    .cards-grid {
+        grid-template-columns: repeat(12, 1fr);
+    }
+    .cards-grid .col-6 {
+        grid-column: span 6;
+    }
+    
+}
+
+@media screen and (min-width: 992px) {
+    
+    .cards-grid .col-4 {
+        grid-column: span 4;
+    }
+}
+
+
+@media screen and (min-width: 1200px) {
+    .container {
+        max-width: 1140px;
+    }    
+}
+
+
+@media screen and (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+}
+
+
+
+
+#chamada-principal h2 {
+    font-size: var(--tamanho-md); 
+    line-height: 1.1;
+}
+
+@media screen and (min-width: 992px) {
+    #chamada-principal h2 {
+        font-size: 28px;
+    }
+}
+
+
+.fotos-impacto {
+    grid-template-columns: repeat(1, 1fr);
+}
+
+
+.fotos-impacto figure {
+    grid-column: span 12;
+    width: 200%;
+}
+
+
+@media screen and (min-width: 768px) {
+    .fotos-impacto figure {
+        grid-column: span 6;
+        width: 1000%;
+    }
+}
+
+
+@media screen and (min-width: 992px) {
+    .fotos-impacto figure {
+        grid-column: span 4;
+    }
+}
+
+
+.footer-content {
+    text-align: center;
+    padding-top: var(--espacamento-lg);
+    padding-bottom: var(--espacamento-lg);
+    border-top: 1px solid var(--cor-borda);
+}
+
+
+.footer-content a {
+    display: block;
+    margin-bottom: 4px;
+}

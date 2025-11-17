@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro Voluntário | Mãos Solidárias ONG</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container"> 
+            
+            <div class="header-logo col-6 col-md-2"> 
+                <a href="index.html">
+                    <img src="img/logomarca.jpg" alt="Logomarca Mãos Solidárias ONG">
+                </a>
+                <h1 style="display: none;">Mãos Solidárias ONG</h1>
+            </div>
+            
+            <div class="header-nav col-6 col-md-10"> 
+                <button class="menu-hamburguer">☰</button> 
+                
+                <nav class="menu-principal">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        
+                        <li class="has-submenu"> 
+                            <a href="projetos.html">Projetos Sociais</a>
+                            <ul class="submenu">
+                                <li><a href="#">Educação e Futuro</a></li>
+                                <li><a href="#">Cozinha Solidária</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Missão</a></li>
+                        <li><a href="#">Transparência</a></li>
+                        <li><a href="cadastro.html">Quero ser Voluntário</a></li> 
+                        
+                        <li><a href="projetos.html#doacao" class="btn-primario">Doar Agora</a></li> 
+                   </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <section>
+                <h2>Quero ser um Voluntário</h2>
+                <p>Preencha seus dados para que possamos te conhecer e te conectar com nossos projetos</p>
+    
+                <form action="/processar-cadastro" method="POST" novalidate>
+    
+                    <fieldset>
+                        <legend>Dados Pessoais (Obrigatórios)</legend>
+                        <div class="cards-grid"> 
+                            
+                            <div class="col-12 col-md-6"> <label for="nome">Nome Completo</label>
+                                <input  type="text"
+                                        id="nome"
+                                        name="nome"
+                                        required
+                                        placeholder="Seu nome completo aqui">
+                            </div>
+
+                            <div class="col-12 col-md-6"> <label  for="email">E-mail:</label>
+                                <input  type="email"
+                                        id="email"
+                                        name="email"
+                                        required
+                                        placeholder="seu.email@exemplo.com">
+                            </div>
+                            
+                            <div class="col-12 col-md-6"> 
+                                <label  for="dataNascimento">Data de Nascimento:</label>
+                                <input  type="date"
+                                        id="dataNascimento"
+                                        name="dataNascimento"
+                                        required>
+                            </div>
+                            
+                            <div class="col-12 col-md-6">
+                                <label  for="cpf">CPF:</label>
+                                <input  type="text"
+                                        id="cpf"
+                                        name="cpf"
+                                        required
+                                        placeholder="999.999.999-99"
+                                        maxlength="14"
+                                        title="Formato: 999.999.999-99"
+                                        pattern="\d{3}\.?\d{3}\.?\d{3}-?\d{2}">
+                            </div>
+                            
+                            <div class="col-12"> <label  for="telefone">Telefone:</label>
+                                <input  type="tel"
+                                        id="telefone"
+                                        name="telefone"
+                                        required
+                                        placeholder="(99) 99999-9999"
+                                        maxlength="15"
+                                        title="Formato:(99) 99999-9999"
+                                        pattern="\(\d{2}\)\s?\d{4,5}-?\d{4}">
+                            </div>    
+                        </div>
+                    </fieldset>
+                                    
+                    <fieldset>
+                        <legend>Endereço e Contato (Obrigatório)</legend> 
+                        <div class="cards-grid">
+                            
+                            <div class="col-12 col-md-6">
+                                <label  for="cep">CEP:</label>
+                                <input  type="text"
+                                        id="cep"
+                                        name="cep"
+                                        required
+                                        placeholder="99999-999"
+                                        maxlength="9"
+                                        title="Formato:99999-999"
+                                        pattern="\d{5}\-?\d{3}">
+                            </div>
+                            
+                            <div class="col-12 col-md-6">
+                                <label  for="endereco">Endereço (Rua/Av e Número)</label>
+                                <input  type="text"
+                                        id="endereco"
+                                        name="endereco"
+                                        required
+                                        placeholder="Rua exemplo, 123">
+                            </div>
+                            
+                            <div class="col-12 col-md-6">
+                                <label  for="cidade">Cidade:</label>
+                                <input  type="text"
+                                        id="cidade"
+                                        name="cidade"
+                                        required>
+                            </div>
+                            
+                            <div class="col-12 col-md-6">
+                                <label for="estado">Estado:</label>
+                                <select id="estado" name="estado" required>
+                                    <option value="">Selecione seu Estado</option>
+                                    <option value="AC">Acre</option>
+                                    <option value="AL">Alagoas</option>
+                                    <option value="AP">Amapá</option>
+                                    <option value="AM">Amazonas</option>
+                                    <option value="BA">Bahia</option>
+                                    <option value="CE">Ceará</option>
+                                    <option value="DF">Distrito Federal</option>
+                                    <option value="ES">Espírito Santo</option>
+                                    <option value="GO">Goiás</option>
+                                    <option value="MA">Maranhão</option>
+                                    <option value="MT">Mato Grosso</option>
+                                    <option value="MS">Mato Grosso do Sul</option>
+                                    <option value="MG">Minas Gerais</option>
+                                    <option value="PA">Pará</option>
+                                    <option value="PB">Paraíba</option>
+                                    <option value="PR">Paraná</option>
+                                    <option value="PE">Pernanbuco</option>
+                                    <option value="PI">Piauí</option>
+                                    <option value="RJ">Rio de Janeiro</option>
+                                    <option value="RN">Rio Grande do Norte</option>
+                                    <option value="RS">Rio Grande do Sul</option>
+                                    <option value="RO">Rondônia</option>
+                                    <option value="RR">Roraima</option>
+                                    <option value="SC">Santa Catarina</option>
+                                    <option value="SP">São Paulo</option>
+                                    <option value="SE">Sergipe</option>
+                                    <option value="TO">Tocantins</option>
+                                 </select>
+                            </div>
+                        </div>
+                    </fieldset>
+    
+                    <div class="form-acoes" style="margin-top: var(--espacamento-lg);">
+                        <button type="submit" class="btn-primario">Enviar Cadastro</button>
+                        <button type="reset" class="btn-primario">Limpar todos os campos</button>
+                    </div>
+                </form>        
+            </section>
+        </div>
+    </main>    
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Mãos Solidárias ONG. Todos os direitos reservados.</p>
+            <p><a href="#">Política de Privacidade</a> | <a href="#">Relatórios de transparência</a></p>
+        </div>
+    </footer>
+
+    <script src="js/form-validation.js"></script>
+</body>
+</html>
