@@ -48,3 +48,32 @@ h1, h2, h3, h4, h5, h6 {
 
 h1 { font-size: var(--tamanho-lg);}
 h2 { font-size: var(--tamanho-md);}
+
+
+
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --cor-fundo: #121212;
+        --cor-texto: #EFEFEF;
+        --cor-texto-claro: #AAAAAA;
+        --cor-borda: #444444;
+        --cor-acento: #FF9900;
+    }
+}
+
+@media (forced-colors: active) {
+    
+    :root {
+        --cor-texto: CanvasText;
+        --cor-fundo: Canvas;
+    }
+    
+    body {
+        background-color: Canvas;
+    }
+
+    a:focus, button:focus, input:focus {
+        outline: 3px solid Highlight; 
+    }
+}
